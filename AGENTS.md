@@ -14,6 +14,7 @@ A CSS theme for Discord. The maintainer may be running it through desktop Vencor
   - `dms-button.css`, `user-panel.css`, `window-controls.css` — small isolated components.
 - `themes/midnight.theme.css` — user-facing entry: variables + `@import` of the build.
 - `src/ayu/colors.css` — fork-only ayu dark palette overlay, appended after the midnight build to produce `build/ayu.css`. Upstream `src/*.css` files stay untouched so pulling from `refact0r/midnight-discord` won't cause merge conflicts. (Upstream `themes/flavors/` variants were removed from this fork.)
+- `phoenix/` — the Discord Phoenix version for Sunbird (`midnight.theme.css`, its fonts, install notes). A standalone file in Sunbird's theme syntax: not built from `src/`, not touched by the build or the class updater.
 - `build/midnight.css` + `build/ayu.css` — generated from `src/*.css` (+ the ayu overlay) by the build tooling and committed to git. **Don't hand-edit.** User `.theme.css` files `@import` the GitHub-Pages-hosted copies of these.
 - `scripts/theme.config.js` — theme-specific paths, import, name, and explicit source order used by the shared dev tooling.
 - `scripts/build.js` — deterministic compiler (`npm run build`); `dev.js` and `serve.js` both use it.
