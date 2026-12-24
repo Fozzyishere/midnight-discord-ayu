@@ -13,6 +13,10 @@ add one of these to your theme import links. you will need to copy the theme var
 - midnight: `https://fozzyishere.github.io/midnight-discord-ayu/build/midnight.css`
 - ayu dark: `https://fozzyishere.github.io/midnight-discord-ayu/build/ayu.css`
 
+### discord phoenix (sunbird)
+
+there is a separate version for discord phoenix, discord's native desktop client, through [sunbird](https://github.com/sunbird-tools/sunbird). see [`phoenix`](phoenix) for install steps and supported versions.
+
 ## contributing
 
 this theme uses a dev script to check for changes in the source css files and combine them into a build file. to run locally:
